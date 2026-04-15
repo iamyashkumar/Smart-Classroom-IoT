@@ -76,8 +76,7 @@ Smart-Classroom-IoT/
 ---
 
 ## 📸 Project Preview
-
-*(Add your circuit diagram image later here)*
+*Circuit diagram will be added soon.*
 
 ---
 
