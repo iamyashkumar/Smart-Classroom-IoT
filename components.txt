@@ -1,0 +1,25 @@
+ESP32 Dev Board
+
+PIR Motion Sensor (HC-SR501)
+
+MAX30102 Pulse Sensor
+
+DHT11 Temperature Sensor
+
+5V Relay Module (1 or 2 Channel)
+
+Active Buzzer
+
+LEDs (Red, Green)
+
+Resistors (220Ω, 1kΩ)
+
+Breadboard
+
+Jumper Wires (Male-Male, Male-Female)
+
+USB Cable (for ESP32)
+
+Power Supply (5V, 2A)
+
+Demo Load (LED Bulb / Fan for relay testing)
